@@ -1,4 +1,4 @@
-# Proyecto 1:  Sistema de Business Intelligence &amp; Analytics para Retail (Tableau &amp; Excel )
+# Sistema de Business Intelligence &amp; Analytics para Retail (Tableau &amp; Excel )
 
 •	Diseñé un dashboard interactivo en Tableau (.twbx) incorporando funciones de agregación, filtros dinámicos, mapas y analítica avanzada, donde definí e integré métricas clave de negocio como Ingreso Total, Unidades Vendidas y la correlación de rendimiento por producto.
 
