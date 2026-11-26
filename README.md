@@ -1,7 +1,7 @@
-# Sistema de Business Intelligence &amp; Analytics para Retail (Tableau &amp; Excel )
+# Proyecto 1: Dashboards de ventas en Tableau y Excel. 
 
-•	Diseñé un dashboard interactivo en Tableau (.twbx) incorporando funciones de agregación, filtros dinámicos, mapas y analítica avanzada, donde definí e integré métricas clave de negocio como Ingreso Total, Unidades Vendidas y la correlación de rendimiento por producto.
+•	Diseñé un dashboard interactivo en Tableau sobre ventas retail en Chile (dic 2021 – jun 2024), con filtros por año, categoría y zona, mapa de ingresos por ciudad, tendencia mensual, ranking de productos con parámetro Top N y líneas de tendencia entre unidades vendidas e ingresos.
 
-•	Automaticé la generación de un reporte ejecutivo en Excel mediante VBA y Macros, integrando segmentadores, tablas dinámicas y gráficos interactivos para usuarios no técnicos.
+•	Construí en Excel un reporte ejecutivo de ventas por segmento y categoría, con KPIs (ventas totales, ganancias totales y unidades vendidas), tablas dinámicas, gráficos y segmentadores, más macros en VBA para navegación del dashboard (apertura y cierre de vista en pantalla completa).
 
 •	Impacto: Facilité la toma de decisiones gerenciales mediante la definición y análisis visual de KPIs estratégicos, incluyendo el comportamiento temporal de ingresos, la segmentación regional de ventas y el rendimiento por categorías de producto.
