@@ -4,4 +4,4 @@
 
 •	Construí en Excel un reporte ejecutivo de ventas por segmento y categoría, con KPIs (ventas totales, ganancias totales y unidades vendidas), tablas dinámicas, gráficos y segmentadores, más macros en VBA para navegación del dashboard (apertura y cierre de vista en pantalla completa).
 
-•	Impacto: Facilité la toma de decisiones gerenciales mediante la definición y análisis visual de KPIs estratégicos, incluyendo el comportamiento temporal de ingresos, la segmentación regional de ventas y el rendimiento por categorías de producto.
+•	Impacto: Definí y realicé análisis visual de  KPIs estratéficos para analizar la evolución de los ingresos, la distribución regional de las ventas y el rendimiento por categoría de producto. 
