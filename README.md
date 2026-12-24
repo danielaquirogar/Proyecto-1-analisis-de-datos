@@ -1,7 +1,15 @@
 # Proyecto 1: Dashboards de ventas en Tableau y Excel. 
 
-•	Diseñé un dashboard interactivo en Tableau sobre ventas retail en Chile (dic 2021 – jun 2024), con filtros por año, categoría y zona, mapa de ingresos por ciudad, tendencia mensual, ranking de productos con parámetro Top N y líneas de tendencia entre unidades vendidas e ingresos.
+A) Dashboard Interactivo en Tableau (Mercado Retail Chile)
 
-•	Construí en Excel un reporte ejecutivo de ventas por segmento y categoría, con KPIs (ventas totales, ganancias totales y unidades vendidas), tablas dinámicas, gráficos y segmentadores, más macros en VBA para navegación del dashboard (apertura y cierre de vista en pantalla completa).
+• Fuente de datos: Dataset de ventas del sector retail en Chile (diciembre 2021 – junio 2024).
+• Desarrollo: Diseñé un tablero interactivo con filtros dinámicos por año, categoría y zona geográfica. Incluye un mapa de ingresos por ciudad, evolución de tendencia mensual, ranking dinámico de productos mediante parámetro Top N y análisis de correlación (líneas de tendencia) entre unidades vendidas e ingresos.
 
-•	Impacto: Definí y realicé análisis visual de  KPIs estratgicos para analizar la evolución de los ingresos, la distribución regional de las ventas y el rendimiento por categoría de producto. 
+B) Reporte Ejecutivo en Excel (Análisis por Segmento y Categoría)
+
+• Fuente de datos: Base de datos comercial independiente, enfocada en el desglose por segmento de clientes y líneas de producto.
+• Desarrollo: Construí un reporte automatizado con KPIs principales (ventas totales, ganancias totales y unidades vendidas), respaldado por tablas dinámicas, gráficos y segmentadores de datos (slicers). Incorporé macros en VBA para mejorar la experiencia de usuario mediante navegación fluida y controles de apertura/cierre en pantalla completa.
+
+Impacto y Resultados
+
+• Definí y estructuré el análisis visual de KPIs estratégicos en ambas plataformas para evaluar la evolución temporal de los ingresos, la distribución geográfica del mercado y la rentabilidad por categoría y segmento.
