@@ -8,7 +8,7 @@ A) Dashboard Interactivo en Tableau (Mercado Retail Chile)
 B) Reporte Ejecutivo en Excel (Análisis por Segmento y Categoría)
 
 • Fuente de datos: Base de datos comercial independiente, enfocada en el desglose por segmento de clientes y líneas de producto.
-• Desarrollo: Construí un reporte automatizado con KPIs principales (ventas totales, ganancias totales y unidades vendidas), respaldado por tablas dinámicas, gráficos y segmentadores de datos (slicers). Incorporé macros en VBA para mejorar la experiencia de usuario mediante navegación fluida y controles de apertura/cierre en pantalla completa.
+• Desarrollo: Construí un reporte reporte ejecutivo con KPIs principales (ventas totales, ganancias totales y unidades vendidas), respaldado por tablas dinámicas, gráficos y segmentadores de datos (slicers). Incorporé macros en VBA para mejorar la experiencia de usuario mediante navegación fluida y controles de apertura/cierre en pantalla completa.
 
 Impacto y Resultados
 
